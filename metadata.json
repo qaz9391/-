@@ -1,0 +1,8 @@
+
+{
+  "name": "Trading Performance Tracker",
+  "description": "A high-performance trading dashboard and journal app featuring real-time statistics, equity curves, strategy analysis, and psychological journaling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
